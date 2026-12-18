@@ -38,6 +38,10 @@ figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
 .steps > li { position: relative; counter-increment: step; margin: 0; padding: 2px 0 2px 40px; min-height: 28px; break-inside: avoid; }
 .steps > li::before { content: counter(step); position: absolute; left: 0; top: 0; }
 
+.split { display: grid; grid-template-columns: 2fr 3fr; gap: 24px; align-items: center; break-inside: avoid; }
+.split .steps { grid-template-columns: 1fr; }
+.split figure { margin: 8px 0; }
+
 .note { margin: 14px 0; padding: 10px 16px; border: 1px solid #b9dcc6; border-radius: 6px; background: #eaf5ee; break-inside: avoid; }
 .note > :first-child { margin-top: 0; } .note > :last-child { margin-bottom: 0; }
 .note-title { font-weight: 700; }
@@ -49,7 +53,7 @@ tr { break-inside: avoid; }
 
 @media screen and (max-width: 800px) {
   .layout { grid-template-columns: minmax(0, 1fr); }
-  .steps { grid-template-columns: 1fr; }
+  .steps, .split { grid-template-columns: minmax(0, 1fr); }
   .chapter { padding: 0 18px 20px; } h1 { margin: 0 -18px 16px; padding: 20px 18px; font-size: 26px; }
   .pin { width: 22px; height: 22px; line-height: 22px; font-size: 13px; }
   .scroll { overflow-x: auto; }
@@ -58,8 +62,8 @@ tr { break-inside: avoid; }
 @media print {
   body { background: #fff; font-size: 11pt; line-height: 1.4; }
   .chapter { padding: 0; border-radius: 0; overflow: visible; }
-  .chapter + .chapter { break-before: page; }
-  h1 { margin: 0 0 12px; padding: 16px 20px; border-radius: 6px; font-size: 22pt; }
+  .chapter + .chapter { margin-top: 10mm; }
+  h1 { margin: 0 0 12px; break-after: avoid; padding: 16px 20px; border-radius: 6px; font-size: 22pt; }
   h2 { font-size: 15pt; margin-top: 18px; } h3 { font-size: 12.5pt; }
   .legal { margin-top: 16px; font-size: 9pt; color: var(--muted); }
 }

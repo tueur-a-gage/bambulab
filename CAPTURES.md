@@ -6,6 +6,7 @@ Déposer les fichiers dans `docs/images/` avec le nom indiqué. Ne pas dessiner 
 
 - Bambu Studio 2.9.2.65, en français, mode clair, fenêtre d'environ 1600 × 900, format PNG.
 - Imprimante **Bambu Lab P1S, buse 0.4**, plaque **Textured PEI Plate**, filament **Bambu PLA Basic**, profil **0.20mm Standard**.
+- Interrupteur **Avancé** du bloc Processus **activé** (choix du guide), et liste des réglages remontée tout en haut, sauf indication contraire.
 - Le même modèle partout, avec une licence qui autorise la réutilisation des images.
 - **Le dépôt est public** : masquer le nom de compte, l'adresse IP, le numéro de série, le code d'accès, le nom du Wi-Fi et le QR code. Pas de visage sur les photos.
 
@@ -19,7 +20,8 @@ Déposer les fichiers dans `docs/images/` avec le nom indiqué. Ne pas dessiner 
 | 4 | `studio-face.png` | Outil « Positionner sur une face » actif |
 | 4 | `studio-plateaux.png` | Deux plateaux avec des objets |
 | 5 | `studio-qualite.png` | Processus, onglet Qualité |
-| 5 | `studio-resistance.png` | Processus, onglet Résistance (parois et remplissage visibles) |
+| 5 | `studio-resistance-parois.png` | Processus, onglet Résistance, haut de la liste : parois (et coques supérieures/inférieures si visibles) |
+| 5 | `studio-resistance-remplissage.png` | Même onglet, liste défilée jusqu'au remplissage : densité et motif visibles |
 | 5 | `studio-supports.png` | Processus, onglet Supports, supports activés |
 | 5 | `studio-bordure.png` | Processus, onglet Autre, type de bordure visible |
 | 6 | `studio-apercu.png` | Onglet Aperçu après tranchage, « Type de ligne », temps et poids visibles |
