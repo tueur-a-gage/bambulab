@@ -1,0 +1,42 @@
+# Captures et photos à réaliser
+
+Déposer les fichiers dans `docs/images/` avec le nom indiqué. Ne pas dessiner de bulles : elles sont ajoutées par le script.
+
+## Consignes
+
+- Bambu Studio 2.9.2.65, en français, mode clair, fenêtre d'environ 1600 × 900, format PNG.
+- Imprimante **Bambu Lab P1S, buse 0.4**, plaque **Textured PEI Plate**, filament **Bambu PLA Basic**, profil **0.20mm Standard**.
+- Le même modèle partout, avec une licence qui autorise la réutilisation des images.
+- **Le dépôt est public** : masquer le nom de compte, l'adresse IP, le numéro de série, le code d'accès, le nom du Wi-Fi et le QR code. Pas de visage sur les photos.
+
+## À la maison (profil P1S, sans la machine)
+
+| Ch. | Fichier | À montrer |
+|---|---|---|
+| 3 | `studio-preparation.png` | Onglet Préparation, modèle posé sur le plateau, rien de sélectionné |
+| 3 | `studio-choix-imprimante.png` | Liste des imprimantes ouverte, P1S visible |
+| 4 | `studio-barre-outils.png` | Modèle sélectionné, barre d'outils active |
+| 4 | `studio-face.png` | Outil « Positionner sur une face » actif |
+| 4 | `studio-plateaux.png` | Deux plateaux avec des objets |
+| 5 | `studio-qualite.png` | Processus, onglet Qualité |
+| 5 | `studio-resistance.png` | Processus, onglet Résistance (parois et remplissage visibles) |
+| 5 | `studio-supports.png` | Processus, onglet Supports, supports activés |
+| 5 | `studio-bordure.png` | Processus, onglet Autre, type de bordure visible |
+| 6 | `studio-apercu.png` | Onglet Aperçu après tranchage, « Type de ligne », temps et poids visibles |
+| 6 | `studio-apercu-couche.png` | Même vue, curseur des couches à mi-hauteur |
+
+## Au fablab (P1S et AMS)
+
+| Ch. | Fichier | À montrer |
+|---|---|---|
+| 1 | `p1s-face.jpg` | Machine entière de face, AMS dessus, porte fermée |
+| 1 | `p1s-interieur.jpg` | Porte ouverte : tête, plateau et plaque |
+| 1 | `p1s-ecran-accueil.jpg` | Écran d'accueil, de face, sans reflet |
+| 2 | `plaque-pose.jpg` | Plaque présentée contre les guides à l'arrière |
+| 2 | `ams-chargement.jpg` | Filament inséré dans un emplacement de l'AMS |
+| 2 | `p1s-ecran-filament.jpg` | Écran de gestion du filament |
+| 6 | `studio-envoi.png` | Fenêtre d'envoi de l'impression vers la P1S |
+| 6 | `studio-imprimante.png` | Onglet Imprimante pendant une impression |
+| 6 | `handy-suivi.png` | Suivi dans Bambu Handy |
+| 6 | `piece-retrait.jpg` | Plaque froide pliée doucement pour décoller la pièce |
+| 7 | `plaque-nettoyage.jpg` | Nettoyage de la plaque à l'eau chaude et au liquide vaisselle |

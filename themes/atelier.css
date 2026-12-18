@@ -1,0 +1,65 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Atelier theme: sober, green and charcoal. Shared by the website and the PDF. */
+@font-face { font-family: "Source Sans 3"; font-weight: 400; src: url("fonts/source-sans-3-400.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 600; src: url("fonts/source-sans-3-600.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 700; src: url("fonts/source-sans-3-700.woff2") format("woff2"); }
+:root { --green: #0b7a35; --dark: #2f3a35; --ink: #26302b; --muted: #5b6861; --line: #d5dcd8; --bg: #e9ecea; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 "Source Sans 3", "Segoe UI", Arial, sans-serif; }
+a { color: var(--green); }
+img, svg { max-width: 100%; height: auto; }
+
+.topbar { background: var(--dark); color: #fff; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.topbar a { color: #fff; }
+.layout { max-width: 1180px; margin: 24px auto; padding: 0 16px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 24px; align-items: start; }
+.menu ol { list-style: none; margin: 0; padding: 0; }
+.menu a { display: block; padding: 8px 12px; border-radius: 6px; color: var(--ink); text-decoration: none; }
+.menu a:hover { background: #dbe2de; }
+.menu a[aria-current] { background: var(--green); color: #fff; font-weight: 600; }
+.chapter { background: #fff; border-radius: 8px; padding: 0 32px 28px; overflow: hidden; }
+.pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; }
+.site-footer { max-width: 1180px; margin: 0 auto; padding: 8px 16px 32px; color: var(--muted); font-size: 14px; }
+
+h1 { margin: 0 -32px 18px; padding: 26px 32px; background: var(--dark); color: #fff; font-size: 32px; line-height: 1.15; }
+h2 { margin: 26px 0 8px; font-size: 22px; line-height: 1.2; break-after: avoid; }
+h3 { margin: 18px 0 6px; font-size: 18px; break-after: avoid; }
+p, ul, ol { margin: 8px 0; }
+li { margin: 4px 0; }
+
+figure { position: relative; margin: 16px 0; break-inside: avoid; }
+figure .frame { position: relative; }
+figure img, figure svg { display: block; width: 100%; }
+figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
+.pin, .steps > li::before { display: block; width: 28px; height: 28px; border-radius: 50%; background: var(--green); color: #fff; font-size: 16px; line-height: 28px; font-weight: 700; text-align: center; }
+.pin { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 0 0 3px #fff; }
+.zone { position: absolute; border: 3px solid var(--green); border-radius: 6px; }
+.steps { list-style: none; padding: 0; counter-reset: step; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
+.steps > li { position: relative; counter-increment: step; margin: 0; padding: 2px 0 2px 40px; min-height: 28px; break-inside: avoid; }
+.steps > li::before { content: counter(step); position: absolute; left: 0; top: 0; }
+
+.note { margin: 14px 0; padding: 10px 16px; border: 1px solid #b9dcc6; border-radius: 6px; background: #eaf5ee; break-inside: avoid; }
+.note > :first-child { margin-top: 0; } .note > :last-child { margin-bottom: 0; }
+.note-title { font-weight: 700; }
+.note-warning, .note-caution { background: #fdf3e0; border-color: #ecd09a; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+th, td { padding: 7px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+th { background: var(--dark); color: #fff; }
+tr { break-inside: avoid; }
+
+@media screen and (max-width: 800px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: 1fr; }
+  .chapter { padding: 0 18px 20px; } h1 { margin: 0 -18px 16px; padding: 20px 18px; font-size: 26px; }
+  .pin { width: 22px; height: 22px; line-height: 22px; font-size: 13px; }
+  .scroll { overflow-x: auto; }
+}
+@page { size: A4; margin: 12mm 14mm 15mm; @bottom-right { content: counter(page) " / " counter(pages); font: 9pt "Source Sans 3", sans-serif; color: #5b6861; } }
+@media print {
+  body { background: #fff; font-size: 11pt; line-height: 1.4; }
+  .chapter { padding: 0; border-radius: 0; overflow: visible; }
+  .chapter + .chapter { break-before: page; }
+  h1 { margin: 0 0 12px; padding: 16px 20px; border-radius: 6px; font-size: 22pt; }
+  h2 { font-size: 15pt; margin-top: 18px; } h3 { font-size: 12.5pt; }
+  .legal { margin-top: 16px; font-size: 9pt; color: var(--muted); }
+}
