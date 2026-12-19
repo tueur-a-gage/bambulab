@@ -65,8 +65,17 @@ def figure(src, alt, caption):
     return f'<figure><div class="frame">{picture}{"".join(marks)}</div>{legend}</figure>'
 
 
+def include(match):
+    """Return a file of the repository root; a line that is only a link becomes a list item."""
+    path = ROOT / match[1]
+    if not path.is_file():
+        raise BuildError(f"missing included file: {match[1]}")
+    return re.sub(r"^(?=\[)", "- ", path.read_text("utf-8").strip(), flags=re.M)
+
+
 def render(source):
     """Convert one chapter to HTML, with figures and GitHub-style alerts."""
+    source = re.sub(r"<!-- include: ([\w.-]+) -->", include, source)
     source = source.replace("« ", "«\u00a0").replace(" »", "\u00a0»")  # never break a line inside French quotes
     body = markdown.markdown(source, extensions=["tables", "attr_list", "sane_lists", "md_in_html"])
 

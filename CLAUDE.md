@@ -8,6 +8,7 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 
 - [README.md](README.md) : avancement, génération, emplacement des fichiers, syntaxe des bulles, publication. À lire en premier.
 - [Issues GitHub](https://github.com/tueur-a-gage/bambulab/issues) : ce qui reste à faire et à vérifier sur la machine. Les lire avec `gh issue view N --comments` ou, sans connexion, avec `curl -s https://api.github.com/repos/tueur-a-gage/bambulab/issues/N` et `.../N/comments`. Labels : `sécurité`, `photos`, `à vérifier`, `organisation`, `plus tard`.
+- [TIPS.md](TIPS.md) : vidéos et sites intéressants, publiés par `build.py` à la fin du chapitre 8, après l'aide-mémoire. Voir « Liens utiles » plus bas.
 - [CAPTURES.md](CAPTURES.md) : noms exacts et consignes des images.
 - `git log` : historique.
 
@@ -26,6 +27,15 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 - Libellés exacts de l'interface française de la version indiquée dans `docs/guide.yml`.
 - Sources : [wiki Bambu Lab](https://wiki.bambulab.com/fr/home) et [playlist officielle](https://www.youtube.com/playlist?list=PLFUVS59deIm2mawl3Zjk1XI9yp7H7955J). Signaler au responsable du guide ce qui n'est pas sourcé.
 - Ne jamais publier d'images officielles, du wiki ou de boutiques : leur licence ne le permet pas.
+
+## Liens utiles (TIPS.md)
+
+Le responsable y ajoute des liens, parfois bruts. À chaque session où le fichier a changé, le tenir à jour :
+
+- un lien par ligne, `- [Titre clair en français](adresse)`, avec la langue si ce n'est pas le français ;
+- vérifier que le lien répond et que le titre correspond au contenu, retirer les doublons ;
+- signaler un lien mort ou contraire aux règles du fablab avant de le supprimer ;
+- ne jamais recopier ces liens dans le chapitre 8 : il les inclut avec `<!-- include: TIPS.md -->`.
 
 ## Méthode de travail
 

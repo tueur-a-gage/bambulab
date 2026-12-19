@@ -42,6 +42,7 @@ Le résultat est dans `dist/site/`. Si le navigateur n'est pas trouvé, indiquez
 | Élément | Emplacement |
 |---|---|
 | Chapitres | `docs/NN-nom.md`, dans l'ordre des numéros |
+| Liens utiles, à la fin du chapitre 8 | `TIPS.md` (un lien par ligne) |
 | Images | `docs/images/` (une photo absente est remplacée par un cadre « Photo à venir ») |
 | Bulles numérotées | `docs/annotations/<nom de l'image>.yml` |
 | Titre, version, nombre maximal de pages | `docs/guide.yml` |

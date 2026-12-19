@@ -55,3 +55,7 @@ Les vidéos sont en anglais et durent moins de deux minutes. Toutes se trouvent 
 - J'attends que la plaque refroidisse, puis je la plie
 - Je remets la plaque et je jette les chutes
 - Je range les bobines, le bout du filament coincé
+
+## Liens utiles
+
+<!-- include: TIPS.md -->
