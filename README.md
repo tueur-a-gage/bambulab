@@ -10,7 +10,7 @@ Rédigé pour Bambu Studio 2.9.2.65. Guide indépendant, non affilié à Bambu L
 - **Site web** : <https://tueur-a-gage.github.io/bambulab/>
 - **Autocollants** : [à imprimer et à coller sur la machine](pdf/autocollants-p1s.pdf).
 
-Ce qu'il reste à faire : [TODO.md](TODO.md).
+Ce qu'il reste à faire : [issues du projet](https://github.com/tueur-a-gage/bambulab/issues).
 
 ## Avancement
 
