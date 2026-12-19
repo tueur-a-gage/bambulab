@@ -1,14 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 592" role="img" aria-label="Interdit : filaments ABS et ASA" font-family="Source Sans 3, Segoe UI, Arial, sans-serif">
-<rect x="6" y="6" width="828" height="580" rx="26" fill="#fff" stroke="#c8102e" stroke-width="12"/>
-<path d="M12 104V32a20 20 0 0 1 20-20h776a20 20 0 0 1 20 20v72Z" fill="#c8102e"/>
-<text x="420" y="82" text-anchor="middle" font-size="68" font-weight="700" fill="#fff" letter-spacing="6">INTERDIT</text>
-<g transform="translate(205 318)"><g transform="translate(0 34)"><circle r="72" fill="#1a1a1a"/><circle r="50" fill="none" stroke="#fff" stroke-width="5"/><circle r="22" fill="#fff"/></g><path d="M-42 -56c-16-14 16-26 0-42s10-22 0-32" fill="none" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"/><path d="M0 -56c-16-14 16-26 0-42s10-22 0-32" fill="none" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"/><path d="M42 -56c-16-14 16-26 0-42s10-22 0-32" fill="none" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"/></g>
-<path d="M93 206 L317 430" stroke="#c8102e" stroke-width="30"/>
-<circle cx="205" cy="318" r="158" fill="none" stroke="#c8102e" stroke-width="34"/>
-<text x="405" y="220" font-size="118" font-weight="700" fill="#1a1a1a">ABS</text>
-<text x="405" y="335.64" font-size="118" font-weight="700" fill="#1a1a1a">ASA</text>
-<text x="407" y="400" font-size="31" fill="#1a1a1a">Vapeurs de styrène</text>
-<text x="407" y="440" font-size="31" fill="#1a1a1a">et particules ultrafines</text>
-<path d="M12 506H828V560a20 20 0 0 1-20 20H32a20 20 0 0 1-20-20Z" fill="#2f3a35"/>
-<text x="420" y="554" text-anchor="middle" font-size="31" font-weight="600" fill="#fff">Utilisez du PLA, du PETG ou du TPU</text>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 840 592"
+   role="img"
+   aria-label="Interdit : filaments ABS et ASA"
+   font-family="Source Sans 3, Segoe UI, Arial, sans-serif"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="sticker-abs-asa.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.9493243"
+     inkscape:cx="420.14559"
+     inkscape:cy="296"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10" />
+  <g
+     id="g1">
+    <rect
+       x="6"
+       y="6"
+       width="828"
+       height="580"
+       rx="26"
+       fill="#fff"
+       stroke="#c8102e"
+       stroke-width="12"
+       id="rect1" />
+    <path
+       d="M12 104V32a20 20 0 0 1 20-20h776a20 20 0 0 1 20 20v72Z"
+       fill="#c8102e"
+       id="path1" />
+    <text
+       x="417.75879"
+       y="82"
+       text-anchor="middle"
+       font-size="68px"
+       font-weight="700"
+       fill="#ffffff"
+       letter-spacing="6"
+       id="text1">INTERDIT</text>
+    <g
+       id="g11"
+       transform="translate(14,-10)">
+      <g
+         transform="translate(205,318)"
+         id="g5">
+        <g
+           transform="translate(0,34)"
+           id="g3">
+          <circle
+             r="72"
+             fill="#1a1a1a"
+             id="circle1"
+             cx="0"
+             cy="0" />
+          <circle
+             r="50"
+             fill="none"
+             stroke="#ffffff"
+             stroke-width="5"
+             id="circle2"
+             cx="0"
+             cy="0" />
+          <circle
+             r="22"
+             fill="#ffffff"
+             id="circle3"
+             cx="0"
+             cy="0" />
+        </g>
+        <path
+           d="m -42,-56 c -16,-14 16,-26 0,-42 -16,-16 10,-22 0,-32"
+           fill="none"
+           stroke="#1a1a1a"
+           stroke-width="10"
+           stroke-linecap="round"
+           id="path3" />
+        <path
+           d="m 0,-56 c -16,-14 16,-26 0,-42 -16,-16 10,-22 0,-32"
+           fill="none"
+           stroke="#1a1a1a"
+           stroke-width="10"
+           stroke-linecap="round"
+           id="path4" />
+        <path
+           d="m 42,-56 c -16,-14 16,-26 0,-42 -16,-16 10,-22 0,-32"
+           fill="none"
+           stroke="#1a1a1a"
+           stroke-width="10"
+           stroke-linecap="round"
+           id="path5" />
+      </g>
+      <path
+         d="M 93,206 317,430"
+         stroke="#c8102e"
+         stroke-width="30"
+         id="path6" />
+      <circle
+         cx="205"
+         cy="318"
+         r="158"
+         fill="none"
+         stroke="#c8102e"
+         stroke-width="34"
+         id="circle6" />
+    </g>
+    <text
+       x="475.79376"
+       y="223.07799"
+       font-size="118px"
+       font-weight="700"
+       fill="#1a1a1a"
+       id="text6">ABS</text>
+    <text
+       x="470.49298"
+       y="338.11237"
+       font-size="118px"
+       font-weight="700"
+       fill="#1a1a1a"
+       id="text7">ASA</text>
+    <g
+       id="g10"
+       transform="translate(29.180725)">
+      <text
+         x="407"
+         y="400"
+         font-size="31px"
+         fill="#1a1a1a"
+         id="text8">Vapeurs de styrène</text>
+      <text
+         x="407"
+         y="440"
+         font-size="31px"
+         fill="#1a1a1a"
+         id="text9">et particules ultrafines</text>
+    </g>
+    <path
+       d="M12 506H828V560a20 20 0 0 1-20 20H32a20 20 0 0 1-20-20Z"
+       fill="#2f3a35"
+       id="path9" />
+    <text
+       x="420"
+       y="554"
+       text-anchor="middle"
+       font-size="31"
+       font-weight="600"
+       fill="#fff"
+       id="text10">Utilisez du PLA, du PETG ou du TPU</text>
+  </g>
 </svg>

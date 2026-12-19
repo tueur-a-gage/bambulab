@@ -21,21 +21,6 @@ Partez du profil **0.20mm Standard** et ne changez qu'un réglage à la fois.
 | **Carbone** (PLA-CF, PETG-CF…) | **Interdit pour l'instant** | Il est abrasif : il faut une buse et des engrenages en acier trempé |
 | **Bois** (PLA bois) | **Interdit pour l'instant** | Il contient de la poudre de bois : il sera autorisé avec la nouvelle buse |
 
-Ces autocollants sont sur le côté droit de la machine :
-
-<div class="cards" markdown="1">
-<div markdown="1">
-
-![Autocollant : ABS et ASA interdits](images/sticker-abs-asa.svg)
-
-</div>
-<div markdown="1">
-
-![Autocollant : carbone et bois interdits](images/sticker-carbone-bois.svg)
-
-</div>
-</div>
-
 ## Les cinq réglages à connaître
 
 <div class="cards" markdown="1">

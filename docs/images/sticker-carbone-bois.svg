@@ -1,14 +1,177 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 592" role="img" aria-label="Interdit : filaments carbone et bois" font-family="Source Sans 3, Segoe UI, Arial, sans-serif">
-<rect x="6" y="6" width="828" height="580" rx="26" fill="#fff" stroke="#c8102e" stroke-width="12"/>
-<path d="M12 104V32a20 20 0 0 1 20-20h776a20 20 0 0 1 20 20v72Z" fill="#c8102e"/>
-<text x="420" y="82" text-anchor="middle" font-size="68" font-weight="700" fill="#fff" letter-spacing="6">INTERDIT</text>
-<g transform="translate(205 318)"><path d="M-52-96H52V-40H-52ZM-38-30H38V-4L12 40H-12L-38-4Z" fill="#1a1a1a"/><path d="M-52-68H52" stroke="#fff" stroke-width="6"/><circle cx="-58" cy="70" r="8" fill="#1a1a1a"/><circle cx="-30" cy="88" r="10" fill="#1a1a1a"/><circle cx="2" cy="76" r="8" fill="#1a1a1a"/><circle cx="30" cy="92" r="10" fill="#1a1a1a"/><circle cx="60" cy="72" r="8" fill="#1a1a1a"/><circle cx="-8" cy="104" r="7" fill="#1a1a1a"/><circle cx="46" cy="108" r="6" fill="#1a1a1a"/><circle cx="-50" cy="104" r="6" fill="#1a1a1a"/></g>
-<path d="M93 206 L317 430" stroke="#c8102e" stroke-width="30"/>
-<circle cx="205" cy="318" r="158" fill="none" stroke="#c8102e" stroke-width="34"/>
-<text x="405" y="220" font-size="92" font-weight="700" fill="#1a1a1a">CARBONE</text>
-<text x="405" y="310.15999999999997" font-size="92" font-weight="700" fill="#1a1a1a">BOIS</text>
-<text x="407" y="374" font-size="31" fill="#1a1a1a">PLA-CF, PETG-CF, PLA bois…</text>
-<text x="407" y="414" font-size="31" fill="#1a1a1a">Buse actuelle non adaptée</text>
-<path d="M12 506H828V560a20 20 0 0 1-20 20H32a20 20 0 0 1-20-20Z" fill="#2f3a35"/>
-<text x="420" y="554" text-anchor="middle" font-size="31" font-weight="600" fill="#fff">Interdiction provisoire, jusqu'au changement de buse</text>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 840 592"
+   role="img"
+   aria-label="Interdit : filaments carbone et bois"
+   font-family="Source Sans 3, Segoe UI, Arial, sans-serif"
+   version="1.1"
+   id="svg15"
+   sodipodi:docname="sticker-carbone-bois.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs15" />
+  <sodipodi:namedview
+     id="namedview15"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.9493243"
+     inkscape:cx="420.14559"
+     inkscape:cy="296"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg15" />
+  <g
+     id="g1">
+    <rect
+       x="6"
+       y="6"
+       width="828"
+       height="580"
+       rx="26"
+       fill="#fff"
+       stroke="#c8102e"
+       stroke-width="12"
+       id="rect1" />
+    <path
+       d="M12 104V32a20 20 0 0 1 20-20h776a20 20 0 0 1 20 20v72Z"
+       fill="#c8102e"
+       id="path1" />
+    <text
+       x="417.75879"
+       y="82"
+       text-anchor="middle"
+       font-size="68px"
+       font-weight="700"
+       fill="#ffffff"
+       letter-spacing="6"
+       id="text1">INTERDIT</text>
+    <g
+       transform="translate(205,308)"
+       id="g10">
+      <path
+         d="M -52,-96 H 52 v 56 H -52 Z m 14,66 H 38 V -4 L 12,40 H -12 L -38,-4 Z"
+         fill="#1a1a1a"
+         id="path2" />
+      <path
+         d="M -52,-68 H 52"
+         stroke="#ffffff"
+         stroke-width="6"
+         id="path3" />
+      <circle
+         cx="-58"
+         cy="70"
+         r="8"
+         fill="#1a1a1a"
+         id="circle3" />
+      <circle
+         cx="-30"
+         cy="88"
+         r="10"
+         fill="#1a1a1a"
+         id="circle4" />
+      <circle
+         cx="2"
+         cy="76"
+         r="8"
+         fill="#1a1a1a"
+         id="circle5" />
+      <circle
+         cx="30"
+         cy="92"
+         r="10"
+         fill="#1a1a1a"
+         id="circle6" />
+      <circle
+         cx="60"
+         cy="72"
+         r="8"
+         fill="#1a1a1a"
+         id="circle7" />
+      <circle
+         cx="-8"
+         cy="104"
+         r="7"
+         fill="#1a1a1a"
+         id="circle8" />
+      <circle
+         cx="46"
+         cy="108"
+         r="6"
+         fill="#1a1a1a"
+         id="circle9" />
+      <circle
+         cx="-50"
+         cy="104"
+         r="6"
+         fill="#1a1a1a"
+         id="circle10" />
+    </g>
+    <path
+       d="M 93,196 317,420"
+       stroke="#c8102e"
+       stroke-width="30"
+       id="path10" />
+    <circle
+       cx="205"
+       cy="308"
+       r="158"
+       fill="none"
+       stroke="#c8102e"
+       stroke-width="34"
+       id="circle11" />
+    <text
+       x="380.80893"
+       y="235.38995"
+       font-size="92px"
+       font-weight="700"
+       fill="#1a1a1a"
+       id="text11">CARBONE</text>
+    <text
+       x="490.46323"
+       y="334.52875"
+       font-size="92px"
+       font-weight="700"
+       fill="#1a1a1a"
+       id="text12">BOIS</text>
+    <g
+       id="g15"
+       transform="translate(-3.5909879,15.389948)">
+      <text
+         x="407"
+         y="374"
+         font-size="31px"
+         fill="#1a1a1a"
+         id="text13">PLA-CF, PETG-CF, PLA bois…</text>
+      <text
+         x="407"
+         y="414"
+         font-size="31px"
+         fill="#1a1a1a"
+         id="text14">Buse actuelle non adaptée</text>
+    </g>
+    <path
+       d="M12 506H828V560a20 20 0 0 1-20 20H32a20 20 0 0 1-20-20Z"
+       fill="#2f3a35"
+       id="path14" />
+    <text
+       x="420"
+       y="554"
+       text-anchor="middle"
+       font-size="31px"
+       font-weight="600"
+       fill="#ffffff"
+       id="text15">Interdiction provisoire</text>
+  </g>
 </svg>
