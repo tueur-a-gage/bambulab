@@ -9,7 +9,7 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 - [README.md](README.md) : avancement, génération, emplacement des fichiers, syntaxe des bulles, publication. À lire en premier.
 - [Issues GitHub](https://github.com/tueur-a-gage/bambulab/issues) : ce qui reste à faire et à vérifier sur la machine. Les lire avec `gh issue view N --comments` ou, sans connexion, avec `curl -s https://api.github.com/repos/tueur-a-gage/bambulab/issues/N` et `.../N/comments`. Labels : `sécurité`, `photos`, `à vérifier`, `organisation`, `plus tard`.
 - [TIPS.md](TIPS.md) : vidéos et sites intéressants, publiés par `build.py` à la fin du chapitre 8, après l'aide-mémoire. Voir « Liens utiles » plus bas.
-- [CAPTURES.md](CAPTURES.md) : noms exacts et consignes des images.
+- [CAPTURES.md](CAPTURES.md) : noms exacts, consignes et suivi des images. Cocher `[x]` seulement après avoir regardé l'image et vérifié sa conformité. Sinon laisser `[ ]` et écrire « À refaire : » avec la raison précise dans « Remarque ».
 - `git log` : historique.
 
 ## Choix du fablab, à ne pas remettre en cause

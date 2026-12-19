@@ -84,7 +84,7 @@ La meilleure solution reste de **charger la matière prévue**. Sur la P1S, Stud
 2. Dans **Filaments de projet**, ouvrez la liste du filament à changer et choisissez la bobine sous **Filaments AMS**.
 3. Recommencez pour chaque filament de l'ancienne matière.
 4. Cliquez sur **Sync info**, puis **Mappage** : plus aucune ligne ne doit indiquer « Non mappé ».
-5. Dans l'onglet **Supports**, si toute la pièce est maintenant dans une seule matière, remettez l'interface sur **Par défaut** et la **Distance Z supérieure** à 0,2 mm.
+5. Dans l'onglet **Supports**, si toute la pièce est maintenant dans une seule matière, remettez **Support/base d'interface** sur **Défaut** et la **Distance Z supérieure** à 0,2 mm.
 6. Tranchez de nouveau et vérifiez l'aperçu.
 7. Adaptez la porte : ouverte avec la cale pour le PLA seul, fermée dès qu'il y a du PETG.
 {: .steps }
