@@ -20,7 +20,7 @@ Ce guide vous accompagne du modèle 3D à la pièce terminée, avec la **Bambu L
 > **Ça brûle.** La buse dépasse 200 °C et le plateau peut atteindre 100 °C. Laissez refroidir avant de toucher.
 
 - **Gardez les mains hors de la machine** pendant l'impression : la tête se déplace vite.
-- **Aérez la pièce.** L'ABS et l'ASA dégagent des gaz nocifs, dont du styrène : ils ne sont pas tolérés pour l'instant dans le Fablab.
+- **Aérez la pièce.** L'ABS et l'ASA dégagent des gaz nocifs, dont du styrène : ils sont **interdits** au fablab.
 - **Surveillez la première couche.** Si elle n'adhère pas, arrêtez l'impression.
 - **Un doute, un bruit anormal ?** Mettez en pause et appelez un responsable.
 

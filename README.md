@@ -7,7 +7,10 @@ Rédigé pour Bambu Studio 2.9.2.65. Guide indépendant, non affilié à Bambu L
 ## Lire le guide
 
 - **PDF** : dans le dossier [`pdf/`](pdf/), mis à jour automatiquement.
-- **Site web** : publié avec GitHub Pages.
+- **Site web** : <https://tueur-a-gage.github.io/bambulab/>
+- **Autocollants** : [à imprimer et à coller sur la machine](pdf/autocollants-p1s.pdf).
+
+Ce qu'il reste à faire : [TODO.md](TODO.md).
 
 ## Avancement
 
@@ -17,7 +20,7 @@ Rédigé pour Bambu Studio 2.9.2.65. Guide indépendant, non affilié à Bambu L
 - [x] 3. Prendre en main Bambu Studio
 - [x] 4. Préparer le modèle
 - [x] 5. Régler l'impression
-- [ ] 6. Trancher et imprimer
+- [ ] 6. Trancher et imprimer (rédigé, à valider, photos à ajouter)
 - [ ] 7. Entretien et dépannage
 - [ ] 8. Aller plus loin
 
@@ -43,6 +46,7 @@ Le résultat est dans `dist/site/`. Si le navigateur n'est pas trouvé, indiquez
 | Bulles numérotées | `docs/annotations/<nom de l'image>.yml` |
 | Titre, version, nombre maximal de pages | `docs/guide.yml` |
 | Charte graphique | `themes/atelier.css` |
+| Autocollants (A5, deux par feuille A4) | `docs/images/sticker-*.svg` |
 
 Les bulles sont ajoutées à la génération, l'image d'origine reste intacte. Les positions sont en pourcentage de la largeur et de la hauteur :
 

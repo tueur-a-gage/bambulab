@@ -54,7 +54,7 @@ figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
 table { width: 100%; border-collapse: collapse; margin: 12px 0; }
 th, td { padding: 7px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 th { background: var(--dark); color: #fff; }
-tr { break-inside: avoid; }
+tr, .scroll { break-inside: avoid; }
 
 @media screen and (max-width: 800px) {
   .layout { grid-template-columns: minmax(0, 1fr); }

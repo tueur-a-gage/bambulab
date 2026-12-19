@@ -6,17 +6,35 @@ Partez du profil **0.20mm Standard** et ne changez qu'un réglage à la fois.
 
 | Filament | Pour quoi faire | Par l'AMS ? | À savoir |
 |---|---|---|---|
-| **PLA** | Décoration, prototypes, premiers essais | Oui | Se ramollit avant 60 °C : ouvrez la porte pendant l'impression |
-| **PETG** | Pièces utiles, un peu plus résistantes à la chaleur | Oui | Se ramollit entre 60 et 80 °C : ouvrez la porte si le plateau dépasse 60 °C |
+| **PLA** | Décoration, prototypes, premiers essais | Oui | Se ramollit avant 60 °C : ouvrez la porte et bloquez-la avec la cale |
+| **PETG** | Pièces utiles, un peu plus résistantes à la chaleur | Oui | Se ramollit entre 60 et 80 °C : ouvrez la porte avec la cale si le plateau dépasse 60 °C |
 | **TPU** | Pièces souples | Non, sauf « TPU pour AMS » | À charger depuis le porte-bobine externe |
 
-**Les filaments particuliers**
+> [!NOTE]
+> Pourquoi ouvrir la porte ? Machine fermée, la chaleur du plateau s'accumule. Elle peut ramollir le filament avant la buse et provoquer un bouchage ou des déformations.
+
+### Les filaments interdits
 
 | Filament | Au fablab | Pourquoi |
 |---|---|---|
-| **Chargé en carbone** (PLA-CF, PETG-CF) | Non | Abrasif : il use nos buses en inox. Il faut une buse en acier trempé |
-| **PLA bois** | Sur accord d'un responsable | Possible avec notre buse de 0,4 mm, mais à sécher avant usage : il absorbe l'humidité |
-| **ASA et ABS** | Non | Notre buse convient, mais ils dégagent du styrène et des particules ultrafines |
+| **ABS et ASA** | **Interdit** | Ils dégagent du styrène et des particules ultrafines. Le filtre de la machine et la hotte ne suffisent pas à garantir un air sain |
+| **Carbone** (PLA-CF, PETG-CF…) | **Interdit pour l'instant** | Il est abrasif : il faut une buse et des engrenages en acier trempé |
+| **Bois** (PLA bois) | **Interdit pour l'instant** | Il contient de la poudre de bois : il sera autorisé avec la nouvelle buse |
+
+Ces autocollants sont sur le côté droit de la machine :
+
+<div class="cards" markdown="1">
+<div markdown="1">
+
+![Autocollant : ABS et ASA interdits](images/sticker-abs-asa.svg)
+
+</div>
+<div markdown="1">
+
+![Autocollant : carbone et bois interdits](images/sticker-carbone-bois.svg)
+
+</div>
+</div>
 
 ## Les cinq réglages à connaître
 

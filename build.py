@@ -3,7 +3,7 @@
 """Build the guide: a static website and a PDF, from the Markdown chapters.
 
 Usage: build.py [--no-pdf]
-Output: dist/site/ (website, PDF included) and dist/print.html.
+Output: dist/site/ (website, guide and stickers PDF included), dist/print.html and dist/stickers.html.
 """
 import argparse
 import html
@@ -148,6 +148,14 @@ def build_print(chapters, config):
     return target
 
 
+def build_stickers():
+    """Lay out docs/images/sticker-*.svg on A4 sheets, two A5 stickers per sheet."""
+    stickers = [figure(f"images/{path.name}", "", "") for path in sorted((DOCS / "images").glob("sticker-*.svg"))]
+    target = DIST / "stickers.html"
+    target.write_text(page("Autocollants P1S", "\n".join(stickers), "site/stickers.css"), "utf-8")
+    return target, (len(stickers) + 1) // 2
+
+
 def find_browser():
     """Find a Chromium-based browser: BROWSER_BIN, then Linux, then Windows through WSL."""
     if os.environ.get("BROWSER_BIN"):
@@ -209,6 +217,9 @@ def main():
         target = SITE / config["pdf_name"]
         pages = build_pdf(source, target, config["max_pages"])
         print(f"PDF: {target.relative_to(ROOT)} ({pages} page(s))")
+        source, sheets = build_stickers()
+        target = SITE / config["stickers_pdf_name"]
+        print(f"Stickers: {target.relative_to(ROOT)} ({build_pdf(source, target, sheets)} page(s))")
 
 
 if __name__ == "__main__":
