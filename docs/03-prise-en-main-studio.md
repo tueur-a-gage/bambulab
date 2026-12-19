@@ -86,7 +86,7 @@ La meilleure solution reste de **charger la matière prévue**. Sur la P1S, Stud
 4. Cliquez sur **Sync info**, puis **Mappage** : plus aucune ligne ne doit indiquer « Non mappé ».
 5. Dans l'onglet **Supports**, si toute la pièce est maintenant dans une seule matière, remettez l'interface sur **Par défaut** et la **Distance Z supérieure** à 0,2 mm.
 6. Tranchez de nouveau et vérifiez l'aperçu.
-7. Adaptez la porte : ouverte avec la cale pour le PLA, fermée pour le PETG.
+7. Adaptez la porte : ouverte avec la cale pour le PLA seul, fermée dès qu'il y a du PETG.
 {: .steps }
 
 > [!WARNING]

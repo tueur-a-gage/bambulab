@@ -12,6 +12,8 @@ Partez du profil **0.20mm Standard** et ne changez qu'un réglage à la fois.
 
 > [!NOTE]
 > Pourquoi ouvrir la porte avec le PLA ? Machine fermée, la chaleur du plateau s'accumule. Elle peut ramollir le filament avant la buse et provoquer un bouchage ou des déformations.
+>
+> **Pièce qui mélange PLA et PETG** : gardez la porte fermée.
 
 ### Les filaments interdits
 

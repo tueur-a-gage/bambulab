@@ -18,7 +18,7 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 - « Sync info » ne récupère que les filaments de l'AMS : la P1S ne détecte pas sa buse.
 - Filaments autorisés : PLA, PETG, TPU.
 - **ABS et ASA interdits** : l'aspiration est insuffisante. **Carbone et bois interdits** tant que la buse et les engrenages ne sont pas en acier trempé. Deux interdictions, deux autocollants séparés.
-- Porte entrouverte avec la cale pour le **PLA seulement**. PETG porte fermée, même si le wiki conseille d'ouvrir quand le plateau dépasse 60 °C.
+- Porte entrouverte avec la cale pour le **PLA seulement**. PETG, et pièces mélangeant PLA et PETG : porte fermée, même si le wiki conseille d'ouvrir quand le plateau dépasse 60 °C.
 - Envoi en Wi-Fi depuis Bambu Studio. Pas de lancement depuis Bambu Handy, qui n'est cité que pour le suivi.
 - Mode **Avancé** de Bambu Studio activé dans tout le guide.
 

@@ -42,7 +42,7 @@ Les vidéos sont en anglais et durent moins de deux minutes. Toutes se trouvent 
 - Filament autorisé : PLA, PETG ou TPU
 - Dans Studio : P1S, buse 0.4, Textured PEI Plate, bon filament
 - Pièce bien orientée, supports vérifiés dans l'aperçu
-- Porte ouverte avec la cale pour le PLA
+- Porte ouverte avec la cale pour le PLA seul, fermée s'il y a du PETG
 
 **Pendant**
 

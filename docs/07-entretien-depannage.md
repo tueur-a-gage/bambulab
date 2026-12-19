@@ -29,7 +29,7 @@ C'est **la première chose à faire** quand une pièce n'adhère pas : les trace
 | **Dessous rugueux ou affaissé** | Partie dans le vide | Changez l'orientation ou activez les supports ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/overhang)) |
 | **Couches creuses ou manquantes** | Buse en partie bouchée | Appelez un responsable ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/under-extrusion)) |
 | **Plus rien ne sort** | Buse bouchée ou filament bloqué | Mettez en pause, appelez un responsable ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/clog)) |
-| **Couches qui se fendent** | Pièce refroidie trop vite, filament humide | Gardez la porte fermée, sauf pour le PLA. Si cela continue, changez de bobine ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/interlayer-cracking)) |
+| **Couches qui se fendent** | Pièce refroidie trop vite, filament humide | Gardez la porte fermée, sauf pour le PLA seul. Si cela continue, changez de bobine ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/interlayer-cracking)) |
 | **Voyant rouge sur l'AMS** | Filament emmêlé, cassé ou mal inséré | Lisez le message, vérifiez que la bobine tourne librement |
 | **Studio ne trouve pas la P1S** | Machine éteinte ou autre réseau Wi-Fi | Vérifiez que le PC et la machine sont sur le même réseau |
 
