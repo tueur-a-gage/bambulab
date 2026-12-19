@@ -1,0 +1,43 @@
+# CLAUDE.md
+
+Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d'un fablab. Markdown converti en site et en PDF par `build.py`.
+
+**Ce dépôt est public** : aucun nom, e-mail, adresse IP, numéro de série ou code, ni ici ni dans le guide.
+
+## Où trouver quoi
+
+- [README.md](README.md) : avancement, génération, emplacement des fichiers, syntaxe des bulles, publication. À lire en premier.
+- [TODO.md](TODO.md) : ce qui reste à faire et à vérifier sur la machine.
+- [CAPTURES.md](CAPTURES.md) : noms exacts et consignes des images.
+- `git log` : historique.
+
+## Choix du fablab, à ne pas remettre en cause
+
+- P1S avec AMS, buse 0,4 mm inox, plaque PEI texturée uniquement. Les autres buses et plaques sont citées brièvement.
+- Filaments autorisés : PLA, PETG, TPU.
+- **ABS et ASA interdits** : l'aspiration est insuffisante. **Carbone et bois interdits** tant que la buse et les engrenages ne sont pas en acier trempé. Deux interdictions, deux autocollants séparés.
+- Porte entrouverte avec la cale pour le **PLA seulement**. PETG porte fermée, même si le wiki conseille d'ouvrir quand le plateau dépasse 60 °C.
+- Envoi en Wi-Fi depuis Bambu Studio. Pas de lancement depuis Bambu Handy, qui n'est cité que pour le suivi.
+- Mode **Avancé** de Bambu Studio activé dans tout le guide.
+
+## Rédaction
+
+- Vouvoiement, phrases courtes, une image à bulles plutôt qu'un long texte, sans être trop concis. Plafond de pages : `max_pages` dans `docs/guide.yml`, et jamais 30.
+- Libellés exacts de l'interface française de la version indiquée dans `docs/guide.yml`.
+- Sources : [wiki Bambu Lab](https://wiki.bambulab.com/fr/home) et [playlist officielle](https://www.youtube.com/playlist?list=PLFUVS59deIm2mawl3Zjk1XI9yp7H7955J). Signaler au responsable du guide ce qui n'est pas sourcé.
+- Ne jamais publier d'images officielles, du wiki ou de boutiques : leur licence ne le permet pas.
+
+## Méthode de travail
+
+1. Commencer par `git pull` : la CI commite les PDF.
+2. Regarder `git status` et `git diff` : le responsable modifie aussi les fichiers à la main. Garder ses changements, en particulier les `sticker-*.svg` retouchés dans un éditeur, à ne pas régénérer. Les autocollants restent hors des chapitres.
+3. Modifier, lancer `.venv/bin/python build.py`, puis **regarder le rendu** du site et du PDF : bulles, coupures de page, débordements.
+4. Faire valider chaque chapitre modifié, puis mettre à jour README.md, TODO.md et CAPTURES.md si besoin.
+5. Commiter en anglais, en local. Le responsable fait lui-même le `git push`, qui publie le site.
+
+## Pièges
+
+- Dans un `<div class="split" markdown="1">`, mettre uniquement une image et une liste : un paragraphe en plus casse la grille.
+- Changer ou recadrer une image oblige à revoir les positions de son fichier dans `docs/annotations/`.
+- Une photo absente donne un cadre « Photo à venir », mais un SVG absent arrête la génération.
+- Ne pas modifier `pdf/` à la main : la CI le régénère.
