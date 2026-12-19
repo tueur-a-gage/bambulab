@@ -7,11 +7,11 @@ Partez du profil **0.20mm Standard** et ne changez qu'un réglage à la fois.
 | Filament | Pour quoi faire | Par l'AMS ? | À savoir |
 |---|---|---|---|
 | **PLA** | Décoration, prototypes, premiers essais | Oui | Se ramollit avant 60 °C : ouvrez la porte et bloquez-la avec la cale |
-| **PETG** | Pièces utiles, un peu plus résistantes à la chaleur | Oui | Se ramollit entre 60 et 80 °C : ouvrez la porte avec la cale si le plateau dépasse 60 °C |
+| **PETG** | Pièces utiles, un peu plus résistantes à la chaleur | Oui | Se ramollit entre 60 et 80 °C : gardez la porte fermée |
 | **TPU** | Pièces souples | Non, sauf « TPU pour AMS » | À charger depuis le porte-bobine externe |
 
 > [!NOTE]
-> Pourquoi ouvrir la porte ? Machine fermée, la chaleur du plateau s'accumule. Elle peut ramollir le filament avant la buse et provoquer un bouchage ou des déformations.
+> Pourquoi ouvrir la porte avec le PLA ? Machine fermée, la chaleur du plateau s'accumule. Elle peut ramollir le filament avant la buse et provoquer un bouchage ou des déformations.
 
 ### Les filaments interdits
 

@@ -23,7 +23,6 @@ Détail et consignes dans [CAPTURES.md](CAPTURES.md).
 
 ## Relecture
 
-- [ ] Chapitre 6, trancher et imprimer
 - [ ] Chapitres 1, 2, 7 et 8, quand ils seront rédigés
 
 ## Plus tard : autoriser le carbone et le bois

@@ -20,7 +20,7 @@ Ce qu'il reste à faire : [TODO.md](TODO.md).
 - [x] 3. Prendre en main Bambu Studio
 - [x] 4. Préparer le modèle
 - [x] 5. Régler l'impression
-- [ ] 6. Trancher et imprimer (rédigé, à valider, photos à ajouter)
+- [x] 6. Trancher et imprimer (photos à ajouter)
 - [ ] 7. Entretien et dépannage
 - [ ] 8. Aller plus loin
 

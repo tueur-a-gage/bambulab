@@ -1,0 +1,3 @@
+pins:
+  - [87.5, 45]    # layer slider
+  - [37, 88]      # toolpath slider
