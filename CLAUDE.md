@@ -14,7 +14,8 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 
 ## Choix du fablab, à ne pas remettre en cause
 
-- P1S avec AMS, buse 0,4 mm inox, plaque PEI texturée uniquement. Les autres buses et plaques sont citées brièvement.
+- P1S avec AMS de première génération (ne sèche pas le filament), buse 0,4 mm inox, plaque PEI texturée uniquement. Les autres buses et plaques sont citées brièvement.
+- « Sync info » ne récupère que les filaments de l'AMS : la P1S ne détecte pas sa buse.
 - Filaments autorisés : PLA, PETG, TPU.
 - **ABS et ASA interdits** : l'aspiration est insuffisante. **Carbone et bois interdits** tant que la buse et les engrenages ne sont pas en acier trempé. Deux interdictions, deux autocollants séparés.
 - Porte entrouverte avec la cale pour le **PLA seulement**. PETG porte fermée, même si le wiki conseille d'ouvrir quand le plateau dépasse 60 °C.

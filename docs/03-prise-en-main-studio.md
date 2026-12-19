@@ -21,8 +21,8 @@ Bambu Studio transforme un modèle 3D en instructions pour l'imprimante : on dit
 
 1. **Imprimante** : Bambu Lab P1S.
 2. **Plaque** : Textured PEI Plate.
-3. **Sync info** : récupère les informations de la buse et de l'AMS.
-4. **Buse** : diamètre 0.4, débit Standard.
+3. **Sync info** : récupère les filaments chargés dans l'AMS, mais pas la buse.
+4. **Buse** : diamètre 0.4, débit Standard. À vérifier vous-même, la P1S ne détecte pas sa buse.
 5. **Filament** : celui qui est réellement chargé.
 6. **Profil** : 0.20mm Standard convient à la plupart des pièces.
 {: .steps }

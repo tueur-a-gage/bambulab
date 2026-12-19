@@ -8,7 +8,7 @@ La P1S fabrique une pièce en déposant du plastique fondu, couche après couche
 
 ![P1S de face, porte fermée, avec l'AMS posé dessus](images/p1s-face.jpg)
 
-- **L'AMS**, sur le dessus : il contient jusqu'à quatre bobines et change de filament tout seul.
+- **L'AMS**, sur le dessus : il contient jusqu'à quatre bobines et change de filament tout seul. Il protège les bobines de l'humidité, mais ne les sèche pas.
 - **L'écran et ses boutons**, en haut à gauche.
 - **La porte vitrée** : elle protège des pièces chaudes et en mouvement.
 - **Le porte-bobine externe**, à l'arrière : pour les filaments qui ne passent pas dans l'AMS.
