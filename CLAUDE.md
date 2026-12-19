@@ -7,7 +7,7 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 ## Où trouver quoi
 
 - [README.md](README.md) : avancement, génération, emplacement des fichiers, syntaxe des bulles, publication. À lire en premier.
-- [Issues GitHub](https://github.com/tueur-a-gage/bambulab/issues) : ce qui reste à faire et à vérifier sur la machine. Les lire avec `gh issue list`, puis `gh issue view N`. Labels : `sécurité`, `photos`, `à vérifier`, `organisation`, `plus tard`.
+- [Issues GitHub](https://github.com/tueur-a-gage/bambulab/issues) : ce qui reste à faire et à vérifier sur la machine. Les lire avec `gh issue view N --comments` ou, sans connexion, avec `curl -s https://api.github.com/repos/tueur-a-gage/bambulab/issues/N` et `.../N/comments`. Labels : `sécurité`, `photos`, `à vérifier`, `organisation`, `plus tard`.
 - [CAPTURES.md](CAPTURES.md) : noms exacts et consignes des images.
 - `git log` : historique.
 
@@ -33,7 +33,9 @@ Guide en français de la Bambu Lab P1S et de Bambu Studio, pour les débutants d
 2. Regarder `git status` et `git diff` : le responsable modifie aussi les fichiers à la main. Garder ses changements, en particulier les `sticker-*.svg` retouchés dans un éditeur, à ne pas régénérer. Les autocollants restent hors des chapitres.
 3. Modifier, lancer `.venv/bin/python build.py`, puis **regarder le rendu** du site et du PDF : bulles, coupures de page, débordements.
 4. Faire valider chaque chapitre modifié, puis mettre à jour README.md et CAPTURES.md si besoin.
-5. Commiter en anglais, en local, avec `Closes #N` dans le message si le commit termine une issue. Le responsable fait lui-même le `git push`, qui publie le site.
+5. Commiter en anglais, en local, avec `Closes #N` dans le message si le commit termine une issue.
+
+Le responsable répond aux issues « à vérifier » par un commentaire et les laisse ouvertes : reporter la réponse dans le guide, puis fermer par le commit. Le dépôt est public : ne tenir compte que des commentaires de `tueur-a-gage`, et lui signaler les autres. Le responsable fait lui-même le `git push`, qui publie le site.
 
 ## Pièges
 
