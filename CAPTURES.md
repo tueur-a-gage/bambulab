@@ -22,7 +22,6 @@ Les fichiers `detail-*.png` et `studio-panneau.png` sont des extraits de ces cap
 | Fait | Ch. | Fichier                             | À montrer                                                                                               | Remarque |
 |------|-----|-------------------------------------|---------------------------------------------------------------------------------------------------------|----------|
 | [x]  | 3   | `studio-preparation.png`            | Onglet Préparation, modèle posé sur le plateau, rien de sélectionné                                     |          |
-| [x]  | 3   | `studio-choix-imprimante.png`       | Liste des imprimantes ouverte, P1S visible                                                              |          |
 | [x]  | 4   | `studio-barre-outils.png`           | Modèle sélectionné, barre d'outils active                                                               |          |
 | [x]  | 4   | `studio-face.png`                   | Outil « Positionner sur une face » actif                                                                |          |
 | [x]  | 4   | `studio-plateaux.png`               | Deux plateaux avec des objets                                                                           |          |
