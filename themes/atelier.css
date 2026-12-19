@@ -42,6 +42,11 @@ figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
 .split .steps { grid-template-columns: 1fr; }
 .split figure { margin: 8px 0; }
 
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; margin: 12px 0; }
+.cards > div { break-inside: avoid; }
+.cards h3 { margin-top: 0; }
+.cards figure { margin: 6px 0; border: 1px solid var(--line); }
+
 .note { margin: 14px 0; padding: 10px 16px; border: 1px solid #b9dcc6; border-radius: 6px; background: #eaf5ee; break-inside: avoid; }
 .note > :first-child { margin-top: 0; } .note > :last-child { margin-bottom: 0; }
 .note-title { font-weight: 700; }
@@ -53,7 +58,7 @@ tr { break-inside: avoid; }
 
 @media screen and (max-width: 800px) {
   .layout { grid-template-columns: minmax(0, 1fr); }
-  .steps, .split { grid-template-columns: minmax(0, 1fr); }
+  .steps, .split, .cards { grid-template-columns: minmax(0, 1fr); }
   .chapter { padding: 0 18px 20px; } h1 { margin: 0 -18px 16px; padding: 20px 18px; font-size: 26px; }
   .pin { width: 22px; height: 22px; line-height: 22px; font-size: 13px; }
   .scroll { overflow-x: auto; }

@@ -15,8 +15,8 @@ Rédigé pour Bambu Studio 2.9.2.65. Guide indépendant, non affilié à Bambu L
 - [ ] 1. Découvrir la P1S
 - [ ] 2. Préparer la machine
 - [x] 3. Prendre en main Bambu Studio
-- [ ] 4. Préparer le modèle
-- [ ] 5. Régler l'impression
+- [x] 4. Préparer le modèle
+- [x] 5. Régler l'impression
 - [ ] 6. Trancher et imprimer
 - [ ] 7. Entretien et dépannage
 - [ ] 8. Aller plus loin
