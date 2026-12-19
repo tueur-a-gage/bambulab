@@ -20,13 +20,8 @@ Détail et consignes dans [CAPTURES.md](CAPTURES.md).
 - [ ] « Sync info » récupère bien la buse et les filaments de l'AMS
 - [ ] Noms des options dans la fenêtre d'envoi : nivellement, timelapse
 - [ ] Façon la plus simple de supprimer des fichiers de la carte SD
-
 - [ ] Modèle de l'AMS (première génération ou AMS 2 Pro) : seul l'AMS 2 Pro sait sécher le filament
 - [ ] Décider qui fait l'entretien du chapitre 7, et acheter graisse, alcool isopropylique et lames de rechange
-
-## Relecture
-
-- [ ] Chapitres 1, 2, 7 et 8
 
 ## Plus tard : autoriser le carbone et le bois
 

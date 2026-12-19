@@ -23,14 +23,14 @@ Pour limiter ce gaspillage :
 
 ## Les techniques à découvrir
 
-| Je veux | Technique | Pour apprendre |
-|---|---|---|
-| Cacher la ligne verticale sur la pièce | Placer la couture, appelée **jointure** dans Studio | [vidéo](https://www.youtube.com/watch?v=JKcnYxyKlWw) · [wiki](https://wiki.bambulab.com/fr/software/bambu-studio/Seam) |
-| Renforcer une seule zone | Les **modificateurs** | [vidéo](https://www.youtube.com/watch?v=NfGk_Q3wDLA) |
-| Utiliser moins de supports | Optimiser les **supports** | [vidéo](https://www.youtube.com/watch?v=64XqrvvzS_c) · [wiki](https://wiki.bambulab.com/fr/software/bambu-studio/support) |
-| Choisir le bon remplissage | Comparer les **motifs** | [vidéo](https://www.youtube.com/watch?v=y6IbY-Fp9bM) · [wiki](https://wiki.bambulab.com/fr/software/bambu-studio/fill-patterns) |
-| Faire tenir une pièce difficile | **Bordure**, jupe et radeau | [vidéo](https://www.youtube.com/watch?v=BOn04D-kG7o) |
-| Colorer avec précision | L'outil **Coloration** | [vidéo](https://www.youtube.com/watch?v=lQ4ySwPQeY4) · [astuces](https://www.youtube.com/watch?v=QxUfxbDBaLg) |
+| Je veux                                | Technique                                           | Pour apprendre                                                                                                                  |
+|----------------------------------------|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| Cacher la ligne verticale sur la pièce | Placer la couture, appelée **jointure** dans Studio | [vidéo](https://www.youtube.com/watch?v=JKcnYxyKlWw) · [wiki](https://wiki.bambulab.com/fr/software/bambu-studio/Seam)          |
+| Renforcer une seule zone               | Les **modificateurs**                               | [vidéo](https://www.youtube.com/watch?v=NfGk_Q3wDLA)                                                                            |
+| Utiliser moins de supports             | Optimiser les **supports**                          | [vidéo](https://www.youtube.com/watch?v=64XqrvvzS_c) · [wiki](https://wiki.bambulab.com/fr/software/bambu-studio/support)       |
+| Choisir le bon remplissage             | Comparer les **motifs**                             | [vidéo](https://www.youtube.com/watch?v=y6IbY-Fp9bM) · [wiki](https://wiki.bambulab.com/fr/software/bambu-studio/fill-patterns) |
+| Faire tenir une pièce difficile        | **Bordure**, jupe et radeau                         | [vidéo](https://www.youtube.com/watch?v=BOn04D-kG7o)                                                                            |
+| Colorer avec précision                 | L'outil **Coloration**                              | [vidéo](https://www.youtube.com/watch?v=lQ4ySwPQeY4) · [astuces](https://www.youtube.com/watch?v=QxUfxbDBaLg)                   |
 
 Les vidéos sont en anglais et durent moins de deux minutes. Toutes se trouvent dans la [playlist officielle](https://www.youtube.com/playlist?list=PLFUVS59deIm2mawl3Zjk1XI9yp7H7955J), et le [wiki de Bambu Lab](https://wiki.bambulab.com/fr/home) est en français.
 

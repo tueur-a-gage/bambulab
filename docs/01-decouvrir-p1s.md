@@ -51,12 +51,12 @@ Quatre menus, à parcourir avec les flèches et **OK** :
 
 Le fablab utilise **uniquement la plaque PEI texturée**. Les autres existent pour des besoins précis :
 
-| Plaque | Son intérêt |
-|---|---|
+| Plaque                      | Son intérêt                                                                      |
+|-----------------------------|----------------------------------------------------------------------------------|
 | **PEI texturée** (la nôtre) | Polyvalente, bonne adhérence, retrait facile à froid. Dessous de pièce granuleux |
-| **PEI lisse** | Donne un dessous de pièce lisse |
-| **Cool Plate SuperTack** | Forte adhérence à basse température, surtout pour le PLA |
-| **Plaque d'ingénierie** | Pour les filaments techniques, avec de la colle |
+| **PEI lisse**               | Donne un dessous de pièce lisse                                                  |
+| **Cool Plate SuperTack**    | Forte adhérence à basse température, surtout pour le PLA                         |
+| **Plaque d'ingénierie**     | Pour les filaments techniques, avec de la colle                                  |
 
 La plaque choisie dans Bambu Studio doit toujours être celle posée sur la machine : c'est elle qui détermine la température.
 
@@ -64,12 +64,12 @@ La plaque choisie dans Bambu Studio doit toujours être celle posée sur la mach
 
 Le fablab utilise une buse de **0,4 mm en acier inoxydable**.
 
-| Diamètre | Pour quoi faire | Inconvénient |
-|---|---|---|
-| **0,2 mm** | Détails très fins, miniatures, petits textes | Très lent, se bouche facilement |
-| **0,4 mm** (la nôtre) | Usage général, le meilleur compromis | - |
-| **0,6 mm** | Grandes pièces solides, filaments chargés | Couches plus visibles |
-| **0,8 mm** | Très grandes pièces, vitesse maximale | Peu précis, supports difficiles à retirer |
+| Diamètre              | Pour quoi faire                              | Inconvénient                              |
+|-----------------------|----------------------------------------------|-------------------------------------------|
+| **0,2 mm**            | Détails très fins, miniatures, petits textes | Très lent, se bouche facilement           |
+| **0,4 mm** (la nôtre) | Usage général, le meilleur compromis         | -                                         |
+| **0,6 mm**            | Grandes pièces solides, filaments chargés    | Couches plus visibles                     |
+| **0,8 mm**            | Très grandes pièces, vitesse maximale        | Peu précis, supports difficiles à retirer |
 
 Deux matières existent : l'**acier inoxydable** pour les filaments courants, et l'**acier trempé**, plus dur, pour les filaments abrasifs comme ceux chargés en carbone.
 

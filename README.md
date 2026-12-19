@@ -15,14 +15,14 @@ Ce qu'il reste à faire : [TODO.md](TODO.md).
 ## Avancement
 
 - [x] 0. Accueil, parcours et sécurité
-- [ ] 1. Découvrir la P1S (rédigé, à valider)
-- [ ] 2. Préparer la machine (rédigé, à valider)
+- [x] 1. Découvrir la P1S (photos à ajouter)
+- [x] 2. Préparer la machine (photos à ajouter)
 - [x] 3. Prendre en main Bambu Studio
 - [x] 4. Préparer le modèle
 - [x] 5. Régler l'impression
 - [x] 6. Trancher et imprimer (photos à ajouter)
-- [ ] 7. Entretien et dépannage (rédigé, à valider)
-- [ ] 8. Aller plus loin (rédigé, à valider)
+- [x] 7. Entretien et dépannage (photos à ajouter)
+- [x] 8. Aller plus loin
 
 ## Générer le guide
 

@@ -41,11 +41,11 @@ Deux minutes de préparation évitent la plupart des échecs.
 
 Le voyant de chaque emplacement vous renseigne :
 
-| Voyant | Signification | Puis-je retirer la bobine ? |
-|---|---|---|
-| **Blanc fixe** | Chargé, mais pas utilisé | Oui |
-| **Blanc clignotant** | En cours d'utilisation | **Non** |
-| **Rouge** | Problème possible | Lisez le message et appelez un responsable |
+| Voyant               | Signification            | Puis-je retirer la bobine ?                |
+|----------------------|--------------------------|--------------------------------------------|
+| **Blanc fixe**       | Chargé, mais pas utilisé | Oui                                        |
+| **Blanc clignotant** | En cours d'utilisation   | **Non**                                    |
+| **Rouge**            | Problème possible        | Lisez le message et appelez un responsable |
 
 **Pour retirer une bobine**, appuyez sur le bouton de l'emplacement, tirez doucement le filament et rembobinez-le.
 
