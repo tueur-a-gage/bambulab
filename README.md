@@ -15,14 +15,14 @@ Ce qu'il reste à faire : [TODO.md](TODO.md).
 ## Avancement
 
 - [x] 0. Accueil, parcours et sécurité
-- [ ] 1. Découvrir la P1S
-- [ ] 2. Préparer la machine
+- [ ] 1. Découvrir la P1S (rédigé, à valider)
+- [ ] 2. Préparer la machine (rédigé, à valider)
 - [x] 3. Prendre en main Bambu Studio
 - [x] 4. Préparer le modèle
 - [x] 5. Régler l'impression
 - [x] 6. Trancher et imprimer (photos à ajouter)
-- [ ] 7. Entretien et dépannage
-- [ ] 8. Aller plus loin
+- [ ] 7. Entretien et dépannage (rédigé, à valider)
+- [ ] 8. Aller plus loin (rédigé, à valider)
 
 ## Générer le guide
 
@@ -42,7 +42,7 @@ Le résultat est dans `dist/site/`. Si le navigateur n'est pas trouvé, indiquez
 | Élément | Emplacement |
 |---|---|
 | Chapitres | `docs/NN-nom.md`, dans l'ordre des numéros |
-| Images | `docs/images/` |
+| Images | `docs/images/` (une photo absente est remplacée par un cadre « Photo à venir ») |
 | Bulles numérotées | `docs/annotations/<nom de l'image>.yml` |
 | Titre, version, nombre maximal de pages | `docs/guide.yml` |
 | Charte graphique | `themes/atelier.css` |

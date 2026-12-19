@@ -12,7 +12,7 @@ Ce guide vous accompagne du modèle 3D à la pièce terminée, avec la **Bambu L
 | Plaque                | PEI texturée                                                |
 | Buse                  | 0,4 mm en acier inoxydable                                  |
 | Filaments             | Chargés par l'AMS, le distributeur à plusieurs bobines      |
-| Envoi des impressions | Par Wi-Fi, depuis un PC ou l'application mobile Bambu Handy |
+| Envoi des impressions | Par Wi-Fi, depuis un PC avec Bambu Studio |
 
 ## Avant de commencer : la sécurité
 

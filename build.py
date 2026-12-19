@@ -30,15 +30,25 @@ WINDOWS_BROWSERS = (
 )
 
 
+missing_photos = set()
+
+
 class BuildError(Exception):
     """A problem in the sources or the environment, reported without a traceback."""
 
 
 def figure(src, alt, caption):
-    """Return a figure; SVG files are inlined, pins come from docs/annotations/<name>.yml."""
+    """Return a figure; SVG files are inlined, pins come from docs/annotations/<name>.yml.
+
+    A missing photo or screenshot gives a placeholder, replaced as soon as the file exists.
+    """
     path = DOCS / src
     if not path.is_file():
-        raise BuildError(f"missing image: docs/{src}")
+        if path.suffix == ".svg":
+            raise BuildError(f"missing image: docs/{src}")
+        missing_photos.add(src)
+        return (f'<figure><div class="placeholder" role="img" aria-label="Photo à venir : {alt}">'
+                f"<strong>Photo à venir</strong><span>{alt}</span></div></figure>")
     if path.suffix == ".svg":
         picture = re.sub(r"^\s*<\?xml.*?\?>", "", path.read_text("utf-8"), flags=re.S).strip()
     else:
@@ -57,6 +67,7 @@ def figure(src, alt, caption):
 
 def render(source):
     """Convert one chapter to HTML, with figures and GitHub-style alerts."""
+    source = source.replace("« ", "«\u00a0").replace(" »", "\u00a0»")  # never break a line inside French quotes
     body = markdown.markdown(source, extensions=["tables", "attr_list", "sane_lists", "md_in_html"])
 
     def to_figure(match):
@@ -213,6 +224,8 @@ def main():
     build_site(chapters, config, with_pdf=not args.no_pdf)
     source = build_print(chapters, config)
     print(f"Website: {SITE.relative_to(ROOT)}/index.html ({len(chapters)} chapter(s))")
+    for src in sorted(missing_photos):
+        print(f"Placeholder used, missing photo: docs/{src}")
     if not args.no_pdf:
         target = SITE / config["pdf_name"]
         pages = build_pdf(source, target, config["max_pages"])

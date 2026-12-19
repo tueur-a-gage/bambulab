@@ -30,6 +30,8 @@ li { margin: 4px 0; }
 figure { position: relative; margin: 16px 0; break-inside: avoid; }
 figure .frame { position: relative; }
 figure img, figure svg { display: block; width: 100%; }
+.placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 190px; padding: 16px 24px; border: 2px dashed #9aa8a0; border-radius: 6px; background: #f1f4f2; color: var(--muted); text-align: center; }
+.placeholder strong { color: var(--ink); }
 figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
 .pin, .steps > li::before { display: block; width: 28px; height: 28px; border-radius: 50%; background: var(--green); color: #fff; font-size: 16px; line-height: 28px; font-weight: 700; text-align: center; }
 .pin { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 0 0 3px #fff; }

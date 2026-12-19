@@ -12,7 +12,7 @@ Détail et consignes dans [CAPTURES.md](CAPTURES.md).
 
 - [ ] Machine : face, intérieur, écran d'accueil (chapitre 1)
 - [ ] Plaque, chargement de l'AMS, écran du filament (chapitre 2)
-- [ ] Fenêtre d'envoi, onglet Imprimante, Bambu Handy, retrait de la pièce (chapitre 6)
+- [ ] Fenêtre d'envoi, onglet Imprimante, retrait de la pièce (chapitre 6)
 - [ ] Nettoyage de la plaque (chapitre 7)
 
 ## À vérifier sur la P1S
@@ -21,9 +21,12 @@ Détail et consignes dans [CAPTURES.md](CAPTURES.md).
 - [ ] Noms des options dans la fenêtre d'envoi : nivellement, timelapse
 - [ ] Façon la plus simple de supprimer des fichiers de la carte SD
 
+- [ ] Modèle de l'AMS (première génération ou AMS 2 Pro) : seul l'AMS 2 Pro sait sécher le filament
+- [ ] Décider qui fait l'entretien du chapitre 7, et acheter graisse, alcool isopropylique et lames de rechange
+
 ## Relecture
 
-- [ ] Chapitres 1, 2, 7 et 8, quand ils seront rédigés
+- [ ] Chapitres 1, 2, 7 et 8
 
 ## Plus tard : autoriser le carbone et le bois
 

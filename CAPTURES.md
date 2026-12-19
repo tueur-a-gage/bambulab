@@ -39,6 +39,5 @@ Déposer les fichiers dans `docs/images/` avec le nom indiqué. Ne pas dessiner 
 | 2 | `p1s-ecran-filament.jpg` | Écran de gestion du filament |
 | 6 | `studio-envoi.png` | Fenêtre d'envoi de l'impression vers la P1S |
 | 6 | `studio-imprimante.png` | Onglet Imprimante pendant une impression |
-| 6 | `handy-suivi.png` | Suivi dans Bambu Handy |
 | 6 | `piece-retrait.jpg` | Plaque froide pliée doucement pour décoller la pièce |
 | 7 | `plaque-nettoyage.jpg` | Nettoyage de la plaque à l'eau chaude et au liquide vaisselle |

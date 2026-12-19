@@ -29,6 +29,10 @@ Avant d'imprimer, vérifiez trois choses :
 
 ## Lancer l'impression
 
+<div class="split" markdown="1">
+
+![Fenêtre d'envoi de l'impression dans Bambu Studio](images/studio-envoi.png)
+
 1. Vérifiez que la plaque est propre, vide et bien en place.
 2. Cliquez sur **Imprimer plateau**.
 3. Choisissez la P1S du fablab dans la liste.
@@ -38,9 +42,13 @@ Avant d'imprimer, vérifiez trois choses :
 7. Cliquez sur **Envoyer**.
 {: .steps }
 
+</div>
+
 ## Surveiller
 
 **Restez près de la machine pendant la première couche** : c'est là que la plupart des problèmes se voient. Ensuite, suivez l'impression depuis l'onglet **Imprimante** de Bambu Studio ou depuis Bambu Handy : progression, caméra, pause et arrêt.
+
+![Onglet Imprimante de Bambu Studio pendant une impression](images/studio-imprimante.png)
 
 | Ce que vous voyez | Ce qu'il faut faire |
 |---|---|
@@ -50,11 +58,17 @@ Avant d'imprimer, vérifiez trois choses :
 
 ## Retirer la pièce
 
+<div class="split" markdown="1">
+
+![Plaque froide pliée doucement pour décoller la pièce](images/piece-retrait.jpg)
+
 1. Attendez quelques minutes que la plaque et la pièce refroidissent.
-2. Retirez la plaque de la machine et posez la sur les surfaces des caissons métalliques (ils sont froids et aident à refroidir plus vite)
+2. Retirez la plaque de la machine et posez-la sur les caissons métalliques : ils sont froids et accélèrent le refroidissement.
 3. Pliez-la doucement : la pièce se détache seule.
 4. Remettez la plaque en place et jetez les chutes.
 {: .steps }
+
+</div>
 
 > [!WARNING]
 > N'arrachez pas une pièce sur une plaque chaude et n'utilisez pas d'outil coupant : vous abîmeriez la plaque.
