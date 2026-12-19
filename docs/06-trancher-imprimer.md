@@ -44,6 +44,8 @@ Avant d'imprimer, vérifiez trois choses :
 
 </div>
 
+Un filament est refusé parce que son type ne correspond pas ? Suivez la partie PLA/PETG du chapitre [Prendre en main Bambu Studio](03-prise-en-main-studio.md), puis tranchez de nouveau.
+
 ## Surveiller
 
 **Restez près de la machine pendant la première couche** : c'est là que la plupart des problèmes se voient. Ensuite, suivez l'impression depuis l'onglet **Imprimante** de Bambu Studio ou depuis Bambu Handy : progression, caméra, pause et arrêt.

@@ -50,6 +50,8 @@ Le responsable répond aux issues « à vérifier » par un commentaire et les l
 
 ## Pièges
 
+- Deux alertes `> [!…]` à la suite fusionnent : les séparer par du texte.
+- Libellés et comportement de Bambu Studio : les vérifier dans le code source public, au tag de la version (`v02.09.02.65`), et dans `bbl/i18n/fr/BambuStudio_fr.po`.
 - Dans un `<div class="split" markdown="1">`, mettre uniquement une image et une liste : un paragraphe en plus casse la grille.
 - Changer ou recadrer une image oblige à revoir les positions de son fichier dans `docs/annotations/`.
 - Une photo absente donne un cadre « Photo à venir », mais un SVG absent arrête la génération.

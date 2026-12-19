@@ -37,6 +37,7 @@ Déposer les fichiers dans `docs/images/` avec le nom indiqué. Ne pas dessiner 
 | 2 | `plaque-pose.jpg` | Plaque présentée contre les guides à l'arrière |
 | 2 | `ams-chargement.jpg` | Filament inséré dans un emplacement de l'AMS |
 | 2 | `p1s-ecran-filament.jpg` | Écran de gestion du filament |
+| 3 | `studio-synchro.png` | Fenêtre « Synchronisation de la buse et du filament », mode Mappage, Paramètres avancés dépliés, avec un projet à deux filaments |
 | 6 | `studio-envoi.png` | Fenêtre d'envoi de l'impression vers la P1S |
 | 6 | `studio-imprimante.png` | Onglet Imprimante pendant une impression |
 | 6 | `piece-retrait.jpg` | Plaque froide pliée doucement pour décoller la pièce |
