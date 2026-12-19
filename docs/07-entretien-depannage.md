@@ -25,11 +25,11 @@ C'est **la première chose à faire** quand une pièce n'adhère pas : les trace
 |---|---|---|
 | **La pièce se décolle** ou ses coins se soulèvent | Plaque sale, petite surface au sol | Lavez la plaque, ajoutez une bordure ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/warping-falling-off-collapsing)) |
 | **Un paquet de fils**, dit « spaghetti » | Pièce décollée ou support manquant | Arrêtez, retirez tout, vérifiez l'aperçu avant de relancer ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/spaghetti)) |
-| **Des fils fins** entre les parties | Filament humide | Demandez à un responsable de faire sécher la bobine : l'AMS ne sèche pas ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/stringing-oozing)) |
+| **Des fils fins** entre les parties | Filament humide | Changez de bobine et signalez l'ancienne à un responsable : l'AMS ne sèche pas le filament ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/stringing-oozing)) |
 | **Dessous rugueux ou affaissé** | Partie dans le vide | Changez l'orientation ou activez les supports ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/overhang)) |
 | **Couches creuses ou manquantes** | Buse en partie bouchée | Appelez un responsable ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/under-extrusion)) |
 | **Plus rien ne sort** | Buse bouchée ou filament bloqué | Mettez en pause, appelez un responsable ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/clog)) |
-| **Couches qui se fendent** | Pièce refroidie trop vite, filament humide | Demandez à un responsable de faire sécher la bobine ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/interlayer-cracking)) |
+| **Couches qui se fendent** | Pièce refroidie trop vite, filament humide | Gardez la porte fermée, sauf pour le PLA. Si cela continue, changez de bobine ([détails](https://wiki.bambulab.com/fr/filament-acc/filament/print-quality/interlayer-cracking)) |
 | **Voyant rouge sur l'AMS** | Filament emmêlé, cassé ou mal inséré | Lisez le message, vérifiez que la bobine tourne librement |
 | **Studio ne trouve pas la P1S** | Machine éteinte ou autre réseau Wi-Fi | Vérifiez que le PC et la machine sont sur le même réseau |
 
